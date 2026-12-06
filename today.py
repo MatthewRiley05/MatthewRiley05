@@ -65,8 +65,10 @@ def simple_request(func_name, query, variables):
     if response.status_code != 200:
         raise Exception(func_name, 'has failed with status', response.status_code, response.text, QUERY_COUNT)
     payload = response.json()
+    if payload.get('data') is None:
+        raise Exception(func_name, 'returned GraphQL errors', payload.get('errors'), QUERY_COUNT)
     if 'errors' in payload:
-        raise Exception(func_name, 'returned GraphQL errors', payload['errors'], QUERY_COUNT)
+        print(f"Warning: {func_name} returned partial GraphQL errors: {payload['errors']}")
     return payload
 
 
@@ -179,11 +181,14 @@ def recursive_loc(owner, repo_name, owner_id, cache_path, cache_data):
             raise Exception('recursive_loc() has failed with status', response.status_code, response.text, QUERY_COUNT)
 
         payload = response.json()
-        if 'errors' in payload:
+        if payload.get('data') is None:
             save_cache(cache_path, cache_data)
-            raise Exception('recursive_loc() returned GraphQL errors', payload['errors'], QUERY_COUNT)
+            raise Exception('recursive_loc() returned GraphQL errors', payload.get('errors'), QUERY_COUNT)
+        if 'errors' in payload:
+            print(f"Warning: recursive_loc() returned partial GraphQL errors: {payload['errors']}")
 
-        branch_ref = payload['data']['repository']['defaultBranchRef']
+        repo_obj = payload['data'].get('repository')
+        branch_ref = repo_obj.get('defaultBranchRef') if repo_obj else None
         if branch_ref is None:
             return 0, 0, 0
 
