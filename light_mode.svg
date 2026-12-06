@@ -12,55 +12,86 @@ size-adjust: 109%;
 .value {fill: #1c1b1f;}
 .addColor {fill: #1e8e3e;}
 .delColor {fill: #d93025;}
-.cc {fill: #b0aab8;}
+.cc {fill: #a8a2b3;}
 text, tspan {white-space: pre;}
 </style>
-<rect x="0.5" y="0.5" width="984px" height="529px" fill="#ffffff" stroke="#cac4d0" rx="15"/>
+<defs>
+<clipPath id="cardClip">
+  <rect x="0.5" y="0.5" width="984" height="529" rx="15"/>
+</clipPath>
+<filter id="glassBlur" x="-20%" y="-20%" width="140%" height="140%">
+  <feGaussianBlur stdDeviation="50"/>
+</filter>
+<linearGradient id="glassBg" x1="0%" y1="0%" x2="100%" y2="100%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.88"/>
+  <stop offset="50%" stop-color="#f9f6fd" stop-opacity="0.92"/>
+  <stop offset="100%" stop-color="#f3eefb" stop-opacity="0.95"/>
+</linearGradient>
+<linearGradient id="glassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+  <stop offset="45%" stop-color="#ffffff" stop-opacity="0"/>
+  <stop offset="100%" stop-color="#ffffff" stop-opacity="0.15"/>
+</linearGradient>
+<linearGradient id="glassBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.90"/>
+  <stop offset="50%" stop-color="#cac4d0" stop-opacity="0.55"/>
+  <stop offset="100%" stop-color="#b69df8" stop-opacity="0.65"/>
+</linearGradient>
+</defs>
+<g clip-path="url(#cardClip)">
+  <rect x="0.5" y="0.5" width="984" height="529" fill="url(#glassBg)" rx="15"/>
+  <circle cx="160" cy="110" r="210" fill="#d0bcff" fill-opacity="0.35" filter="url(#glassBlur)"/>
+  <circle cx="840" cy="430" r="230" fill="#a8c7fa" fill-opacity="0.28" filter="url(#glassBlur)"/>
+  <rect x="0.5" y="0.5" width="984" height="529" fill="url(#glassSheen)" rx="15"/>
+</g>
+<rect x="0.75" y="0.75" width="983.5" height="528.5" fill="none" stroke="url(#glassBorder)" stroke-width="1.5" rx="15"/>
 <circle cx="24" cy="24" r="6" fill="#ff5f56"/>
 <circle cx="44" cy="24" r="6" fill="#ffbd2e"/>
 <circle cx="64" cy="24" r="6" fill="#27c93f"/>
-<text x="34" y="118" fill="#1c1b1f" font-size="7.5">
-<tspan x="34" y="118.0">                           @@@@@@@@@@@@@@@@@@                           </tspan>
-<tspan x="34" y="126.6">                      @@@@@@@@@@@@@@@@@@@@@@@@@@@@                      </tspan>
-<tspan x="34" y="135.2">                  @@@@@@@@@                  @@@@@@@@@                  </tspan>
-<tspan x="34" y="143.8">               @@@@@@                             @@@@@@@               </tspan>
-<tspan x="34" y="152.4">            @@@@@@                                    @@@@@@            </tspan>
-<tspan x="34" y="161.0">          @@@@@                                          @@@@@          </tspan>
-<tspan x="34" y="169.6">        @@@@@                                              @@@@@        </tspan>
-<tspan x="34" y="178.2">       @@@@                                                  @@@@       </tspan>
-<tspan x="34" y="186.8">     @@@@@                                                    @@@@@     </tspan>
-<tspan x="34" y="195.4">    @@@@                                                        @@@@    </tspan>
-<tspan x="34" y="204.0">   @@@@@                                                         @@@@   </tspan>
-<tspan x="34" y="212.6">  @@@@@@@@                                                        @@@@  </tspan>
-<tspan x="34" y="221.2">  @@@@@@@@@@                       @   @@@@@@@@@@@@@@@            @@@@  </tspan>
-<tspan x="34" y="229.8"> @@@@   @@@@@@                   @@@    @@@@@@@@@@@@@@@@@          @@@@ </tspan>
-<tspan x="34" y="238.4"> @@@      @@@@@@               @@@@@                @@@@@@          @@@ </tspan>
-<tspan x="34" y="247.0">@@@@        @@@@@@           @@@@@@@                  @@@@          @@@@</tspan>
-<tspan x="34" y="255.6">@@@@          @@@@@@       @@@@@@@@@                  @@@@          @@@@</tspan>
-<tspan x="34" y="264.2">@@@@            @@@@@@   @@@@@@ @@@@                 @@@@@          @@@@</tspan>
-<tspan x="34" y="272.8">@@@@              @@@@@@@@@@@   @@@@          @@@@@@@@@@@           @@@@</tspan>
-<tspan x="34" y="281.4">@@@@                @@@@@@@     @@@@           @@@@@@@@             @@@@</tspan>
-<tspan x="34" y="290.0">@@@@                  @@@       @@@@            @@@@@               @@@@</tspan>
-<tspan x="34" y="298.6"> @@@                            @@@@             @@@@@              @@@ </tspan>
-<tspan x="34" y="307.2"> @@@@                           @@@@               @@@@@           @@@@ </tspan>
-<tspan x="34" y="315.8">  @@@@                          @@@@                @@@@@         @@@@  </tspan>
-<tspan x="34" y="324.4">  @@@@                          @@@@                 @@@@@        @@@@  </tspan>
-<tspan x="34" y="333.0">   @@@@                                               @@@@@      @@@@   </tspan>
-<tspan x="34" y="341.6">    @@@@                                               @@@@@    @@@@    </tspan>
-<tspan x="34" y="350.2">     @@@@@                                              @@@@@ @@@@@     </tspan>
-<tspan x="34" y="358.8">       @@@@                                               @@@@@@@       </tspan>
-<tspan x="34" y="367.4">        @@@@@                                             @@@@@@        </tspan>
-<tspan x="34" y="376.0">          @@@@@                                          @@@@@          </tspan>
-<tspan x="34" y="384.6">            @@@@@@                                    @@@@@@            </tspan>
-<tspan x="34" y="393.2">               @@@@@@@                             @@@@@@               </tspan>
-<tspan x="34" y="401.8">                  @@@@@@@@@                  @@@@@@@@@                  </tspan>
-<tspan x="34" y="410.4">                      @@@@@@@@@@@@@@@@@@@@@@@@@@@@                      </tspan>
-<tspan x="34" y="419.0">                           @@@@@@@@@@@@@@@@@@                           </tspan>
+<text x="34" y="106" fill="#1c1b1f" font-size="7.5">
+<tspan x="34" y="106.0">                           @@@@@@@@@@@@@@@@@@                           </tspan>
+<tspan x="34" y="114.6">                      @@@@@@@@@@@@@@@@@@@@@@@@@@@@                      </tspan>
+<tspan x="34" y="123.2">                  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                  </tspan>
+<tspan x="34" y="131.8">               @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@               </tspan>
+<tspan x="34" y="140.4">             @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@             </tspan>
+<tspan x="34" y="149.0">           @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@           </tspan>
+<tspan x="34" y="157.6">         @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@         </tspan>
+<tspan x="34" y="166.2">       @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@       </tspan>
+<tspan x="34" y="174.8">      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@      </tspan>
+<tspan x="34" y="183.4">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@     </tspan>
+<tspan x="34" y="192.0">      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@    </tspan>
+<tspan x="34" y="200.6">        @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@   </tspan>
+<tspan x="34" y="209.2">  @       @@@@@@@@@@@@@@@@@@@@@@@@@ @@@@                @@@@@@@@@@@@@@  </tspan>
+<tspan x="34" y="217.8"> @@@@      @@@@@@@@@@@@@@@@@@@@@@   @@@@@                 @@@@@@@@@@@@@ </tspan>
+<tspan x="34" y="226.4"> @@@@@@      @@@@@@@@@@@@@@@@@@     @@@@@@@@@@@@@@@@@       @@@@@@@@@@@ </tspan>
+<tspan x="34" y="235.0"> @@@@@@@@      @@@@@@@@@@@@@@       @@@@@@@@@@@@@@@@@@@     @@@@@@@@@@@ </tspan>
+<tspan x="34" y="243.6">@@@@@@@@@@@      @@@@@@@@@@         @@@@@@@@@@@@@@@@@@@@     @@@@@@@@@@@</tspan>
+<tspan x="34" y="252.2">@@@@@@@@@@@@       @@@@@@           @@@@@@@@@@@@@@@@@@@@     @@@@@@@@@@@</tspan>
+<tspan x="34" y="260.8">@@@@@@@@@@@@@@       @@@      @@    @@@@@@@@@@@@@@@@@@@     @@@@@@@@@@@@</tspan>
+<tspan x="34" y="269.4">@@@@@@@@@@@@@@@@            @@@@    @@@@@@@@@@@@           @@@@@@@@@@@@@</tspan>
+<tspan x="34" y="278.0">@@@@@@@@@@@@@@@@@@        @@@@@@    @@@@@@@@@@@@         @@@@@@@@@@@@@@@</tspan>
+<tspan x="34" y="286.6">@@@@@@@@@@@@@@@@@@@@     @@@@@@@    @@@@@@@@@@@@@      @@@@@@@@@@@@@@@@@</tspan>
+<tspan x="34" y="295.2"> @@@@@@@@@@@@@@@@@@@@@ @@@@@@@@@    @@@@@@@@@@@@@@      @@@@@@@@@@@@@@@ </tspan>
+<tspan x="34" y="303.8"> @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@    @@@@@@@@@@@@@@@      @@@@@@@@@@@@@@ </tspan>
+<tspan x="34" y="312.4"> @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@    @@@@@@@@@@@@@@@@@     @@@@@@@@@@@@@ </tspan>
+<tspan x="34" y="321.0">  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@    @@@@@@@@@@@@@@@@@@     @@@@@@@@@@@  </tspan>
+<tspan x="34" y="329.6">   @@@@@@@@@@@@@@@@@@@@@@@@@@@@@    @@@@@@@@@@@@@@@@@@@     @@@@@@@@@   </tspan>
+<tspan x="34" y="338.2">    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@     @@@@@@@    </tspan>
+<tspan x="34" y="346.8">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@     @@@@@     </tspan>
+<tspan x="34" y="355.4">      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@     @@@      </tspan>
+<tspan x="34" y="364.0">       @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@             </tspan>
+<tspan x="34" y="372.6">         @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@            </tspan>
+<tspan x="34" y="381.2">           @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@           </tspan>
+<tspan x="34" y="389.8">             @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@             </tspan>
+<tspan x="34" y="398.4">               @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@               </tspan>
+<tspan x="34" y="407.0">                  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                  </tspan>
+<tspan x="34" y="415.6">                      @@@@@@@@@@@@@@@@@@@@@@@@@@@@                      </tspan>
+<tspan x="34" y="424.2">                           @@@@@@@@@@@@@@@@@@                           </tspan>
 </text>
 <text x="390" y="30" fill="#1c1b1f" font-size="15">
-<tspan x="390" y="30">matthew@polyu</tspan> -——————————————————————————————————————————-—-
+<tspan x="390" y="30">matthewriley05@polyu</tspan> -———————————————————————————————————-—-
 <tspan x="390" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Linux CachyOS, Android 17, Windows 11</tspan>
-<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ...................... </tspan><tspan class="value" id="age_data">21 years, 5 months, 20 days</tspan>
+<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ...................... </tspan><tspan class="value" id="age_data">22 years, 5 months, 29 days</tspan>
 <tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">The Hong Kong Polytechnic University</tspan>
 <tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Terminal / Shell</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">kitty / fish</tspan>
 <tspan x="390" y="130" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> .............................................. </tspan><tspan class="value">VSCode</tspan>
@@ -78,8 +109,8 @@ text, tspan {white-space: pre;}
 <tspan x="390" y="390" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ............................... </tspan><tspan class="value">Matthew Raymundo</tspan>
 <tspan x="390" y="410" class="cc">. </tspan><tspan class="key">Discord</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">MatthewRiley05</tspan>
 <tspan x="390" y="450">- Telemetry</tspan> -————————————————————————————————————————————-—-
-<tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> .... </tspan><tspan class="value" id="repo_data">21</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="cc" id="contrib_data_dots"> </tspan><tspan class="value" id="contrib_data">25</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> ............. </tspan><tspan class="value" id="star_data">2</tspan>
-<tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> .................... </tspan><tspan class="value" id="commit_data">896</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ......... </tspan><tspan class="value" id="follower_data">4</tspan>
-<tspan x="390" y="510" class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc" id="loc_data_dots"> ........ </tspan><tspan class="value" id="loc_data">1,389,586</tspan> (<tspan class="addColor" id="loc_add">2,203,644</tspan><tspan class="addColor">++</tspan>, <tspan id="loc_del_dots"></tspan><tspan class="delColor" id="loc_del">814,058</tspan><tspan class="delColor">--</tspan>)
+<tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> .... </tspan><tspan class="value" id="repo_data">20</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="cc" id="contrib_data_dots"> </tspan><tspan class="value" id="contrib_data">24</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> ............. </tspan><tspan class="value" id="star_data">0</tspan>
+<tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> .................... </tspan><tspan class="value" id="commit_data">841</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ......... </tspan><tspan class="value" id="follower_data">4</tspan>
+<tspan x="390" y="510" class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc" id="loc_data_dots"> ........ </tspan><tspan class="value" id="loc_data">1,377,319</tspan> (<tspan class="addColor" id="loc_add">2,188,884</tspan><tspan class="addColor">++</tspan>, <tspan id="loc_del_dots"></tspan><tspan class="delColor" id="loc_del">811,565</tspan><tspan class="delColor">--</tspan>)
 </text>
 </svg>
