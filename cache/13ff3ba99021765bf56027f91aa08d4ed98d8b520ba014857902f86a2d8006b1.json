@@ -1,0 +1,148 @@
+{
+  "repos": {
+    "19901794b410d268f916b9d4337bb7fed8d0b18f714567008c069ccea5c17b12": {
+      "additions": 8074,
+      "deletions": 1108,
+      "my_commits": 5,
+      "total_commits": 5
+    },
+    "1d2b9a2123a6c1a7b198b027a198199aa9884617601db60db07bbacde3f06ebc": {
+      "additions": 703764,
+      "deletions": 702039,
+      "my_commits": 9,
+      "total_commits": 51
+    },
+    "1dae39bd02de4f9f3e6876ef662060a5583a2437575c2ca7bc39eeb0994f6004": {
+      "additions": 29442,
+      "deletions": 2287,
+      "my_commits": 42,
+      "total_commits": 71
+    },
+    "314d77cc6d6753d0ecb484ce65d286016ee7de60662bf4875ec60509ab542d39": {
+      "additions": 469,
+      "deletions": 193,
+      "my_commits": 18,
+      "total_commits": 47
+    },
+    "36d6d1ea44159122b8582531978c238daa81e2fc37768721c47e47adfbedc902": {
+      "additions": 1249900,
+      "deletions": 1437,
+      "my_commits": 54,
+      "total_commits": 68
+    },
+    "39219a0487ddbc3fc25720ae769f2c9a24bed7f296fd9712edc0f47c0fd5b9c5": {
+      "additions": 1661,
+      "deletions": 880,
+      "my_commits": 39,
+      "total_commits": 39
+    },
+    "5878747284d7e3e335733cd29f8d5a5d05dbea7e6494c3388fb1f06d4058b819": {
+      "additions": 1582,
+      "deletions": 295,
+      "my_commits": 23,
+      "total_commits": 23
+    },
+    "5bc8520ae1e48ff9fbb1f5408e71326dc4b0f0ce09db02363b49917fce861633": {
+      "additions": 21592,
+      "deletions": 2132,
+      "my_commits": 7,
+      "total_commits": 12
+    },
+    "896265b3643031d18927a8032b378e134c227c00a78cb27b5c867059b769dca2": {
+      "additions": 1565,
+      "deletions": 969,
+      "my_commits": 32,
+      "total_commits": 46
+    },
+    "996b22e6237b222ccc1ea71027a7ca3f5a69c928cbe1ea3aaa86646b261535d4": {
+      "additions": 4409,
+      "deletions": 540,
+      "my_commits": 21,
+      "total_commits": 31
+    },
+    "ad8c8cf5de128e4db7a30e5d8216e5e075414d3ab2ca55d3f138616b51d50a60": {
+      "additions": 577,
+      "deletions": 1,
+      "my_commits": 2,
+      "total_commits": 2
+    },
+    "b23eb0fbfc2c1b59425cdef42b35833ec74c53544d6a9256b8a71422a85a96a8": {
+      "additions": 3035,
+      "deletions": 380,
+      "my_commits": 11,
+      "total_commits": 11
+    },
+    "b361d321161d3831dacd08770d0be4cc3ffc88460ed8c3ce479ba03a429757ff": {
+      "additions": 6664,
+      "deletions": 4325,
+      "my_commits": 41,
+      "total_commits": 56
+    },
+    "b54dcae0113f430c360380223808e2f5d36f7e04e7d4faac0c72fd7ce8c6580d": {
+      "additions": 22284,
+      "deletions": 3999,
+      "my_commits": 39,
+      "total_commits": 46
+    },
+    "bfdd8b733ac7ddd969490f4df4424683d72826f518332312c97041b170d6417f": {
+      "additions": 15263,
+      "deletions": 1,
+      "my_commits": 3,
+      "total_commits": 3
+    },
+    "c886a32e8d5a16c927ac78556e2b3d9d0e59235f1f7d226901b54e8aa6f66033": {
+      "additions": 1295,
+      "deletions": 215,
+      "my_commits": 14,
+      "total_commits": 16
+    },
+    "e06bb904675e87dfb13cf980f7cfa0c6dae0ae44f99a9f175bd0d27fcd670180": {
+      "additions": 925,
+      "deletions": 17,
+      "my_commits": 10,
+      "total_commits": 10
+    },
+    "e3d6b5b057c10a1bb059bf30057508a3945418c3288ac530397efa81231961ef": {
+      "additions": 1648,
+      "deletions": 176,
+      "my_commits": 4,
+      "total_commits": 25
+    },
+    "eb753700e0d37762a80b9611b6cf059b2b6376959d4a221b2d156da17bc83c9d": {
+      "additions": 82776,
+      "deletions": 64040,
+      "my_commits": 228,
+      "total_commits": 237
+    },
+    "ef4ff5664e980be5d88c109c2103fb97c99204789a24a68fb1685267d561faee": {
+      "additions": 10723,
+      "deletions": 7989,
+      "my_commits": 100,
+      "total_commits": 100
+    },
+    "f55329ea00bed6bb09cd4053076eaf891f4baf83198b8d7fba7d088c2e18d82b": {
+      "additions": 97,
+      "deletions": 41,
+      "my_commits": 36,
+      "total_commits": 638
+    },
+    "fba43a1e113b6583b693ef4af32f73c10eea281ff505187f89f583648d352ca5": {
+      "additions": 26097,
+      "deletions": 15837,
+      "my_commits": 124,
+      "total_commits": 255
+    },
+    "fc82a82144d88920964773f6a239affa69a4617efdd185eb9ba52828638b36c9": {
+      "additions": 3440,
+      "deletions": 825,
+      "my_commits": 29,
+      "total_commits": 55
+    },
+    "fce4bd99bc1dfd2221496bfb8f4265904888e122be68712e36802cd0490ae795": {
+      "additions": 6198,
+      "deletions": 4308,
+      "my_commits": 3,
+      "total_commits": 3
+    }
+  }
+}
