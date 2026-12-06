@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="530px" viewBox="0 0 985 530" font-size="16px">
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="530px" viewBox="0 0 985 530" font-size="16px">
 <style>
 @font-face {
 src: local('Consolas'), local('Consolas Bold');
@@ -17,60 +17,37 @@ text, tspan {white-space: pre;}
 </style>
 <defs>
 <clipPath id="cardClip">
-  <rect x="0.5" y="0.5" width="984" height="529" rx="24"/>
+  <rect x="0.5" y="0.5" width="984" height="529" rx="15"/>
 </clipPath>
 <filter id="glassBlur" x="-20%" y="-20%" width="140%" height="140%">
-  <feGaussianBlur stdDeviation="45"/>
-</filter>
-<filter id="ribbonBlur" x="-10%" y="-10%" width="120%" height="120%">
-  <feGaussianBlur stdDeviation="9"/>
-</filter>
-<filter id="bevelMed" x="-10%" y="-10%" width="120%" height="120%">
-  <feGaussianBlur stdDeviation="2.5"/>
-</filter>
-<filter id="liquidRefract" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
-  <feImage xlink:href="data:image/png;base64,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" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAe0AAAEJCAIAAAA2A+g4AAAGU0lEQVR42u3cPW4bWRqG0ff+cBXKexPagHLlyhUKnTpw4Nyhc+fOvYHeRG/D+gHMuvdOQFJQz7THGqAheoBzQBAlocCgggcfviqyvH//Pj9w8S6PLQ/J9wBwBt+Th+Rx5OLDD8/p//mvy7s8tdyvPDxmrazlSgKcR0lKSUr+/D33JU8jlx9/1vGr29w/ZY7MmTmyZqLjAGdMeUmtqS21ZrV8vc3Vpx93/Pom375lbBlbxjjWfE2XEeBs83itqTWtpbW0ntrz5SbXn/+u4zfX+fYt25Ztn+2U8jUTHQc4Y8prWk1r6T29p+9Sez5f5+bLXzt+e3WK+Jb9Pvst23aax+1VAM44j5fUmt6y69n19F16T+35dJXbr6eO313m6T7byH7L/sUwPkfWsh8HOPd+vBz3Kr1n17PbpfeUlo+XufsjPUl7ypjZxmmpMrJtmfM0jOs4wLk7Xmt6Te/p7TiSt5ZRT/P4us+cGeNY8DGOEZ8zK/YqAGd+7rA+3+2s6e0Y8dpSDh1/d5HHh4yZMTPG8eAQ8cQwDvBL5PyQ8vb8amk1pebDRXp7zFqZK3Me34/f/VkaDvCrTOWHBcvzjuXwXkpGSc9D1spK5srM8fjlOqXWzOIyApzBXMeHvw8LlvL8BMvpz5T0n/54SplJczEBzmCNn5/TX/NBbWQYyQHe1njddru+8uOKZTnAW07ir65uf/2HFnc+Ad4m4v/LydX1Avi/puMAOg6AjgOg4wA6DoCOA6DjAOg4gI4DoOMA6DgAOg6g4wDoOAA6DoCOA+g4ADoOgI4D6DgAOg6AjgOg4wA6DoCOA6DjAOg4gI4DoOMA6DgAOg6g4wDoOAA6DoCOA+g4ADoOgI4D6DgAOg6AjgOg4wA6DoCOA6DjAOg4gI4DoOMA6DgAOg6g4wDoOAA6DoCOA+g4ADoOgI4D6DgAOg6AjgOg4wA6DoCOA6DjAOg4gI4DoOMA6DgAOg6g4wDoOAA6DoCOA+g4ADoOgI4D6DgAOg6AjgOg4wA6DoCOA6DjAOg4gI4DoOMA6DgAOg6g4wDoOAA6DoCOA+g4ADoOgI4D6DgAOg6AjgOg4wA6DoCOA6DjAOg4gI4DoOMA6DgAOg6g4wDoOAA6DoCOA+g4ADoOgI4D6DgAOg6AjgOg4wA6DoCOA6DjAOg4gI4DoOMA6DgAOg6g4wDoOAA6DoCOA+g4ADoOgI4D6DgAOg6AjgOg4wA6DoCOA6DjAOg4gI4DoOMA6DgAOg6g4wDoOAA6DqDjAOg4ADoOgI4D6DgAOg6AjgOg4wA6DoCOA6DjAOg4gI4DoOMA6DgAOg6g4wDoOAA6DqDjAOg4ADoOgI4D6DgAOg6AjgOg4wA6DoCOA6DjAOg4gI4DoOMA6DgAOg6g4wDoOAA6DqDjAOg4ADoOgI4D6DgAOg6AjgOg4wA6DoCOA6DjAOg4gI4DoOMA6DgAOg6g4wDoOAA6DqDjAOg4ADoOgI4D6DgAOg6AjgOg4wA6DoCOA6DjAOg4gI4DoOMA6DgAOg6g4wDoOAA6DqDjAOg4ADoOgI4D6DgAOg6AjgOg4wA6DsCvqr/+1LVcLoC3UJJV/ul5XMQB3jTl6x+dx8dwSQHeWktme03HvyflNMc/v784WDMxjAOcayp/3pusvx6c3nseUkpKSa2pJaUe/yynjk8XEiBnexblsBFZyVrH15yZK2tmrWSlj8eUpNbUmtpSa0pNqUlNeTmeA3AmhzuUa2bNzMNrZM6smZb0Dxf5/c+0mtbSWlpPa8esH4d5KQc4Z8WTHPM9ZsbI2DJGxsiaefdbepJyn1rTWnpP36W11H5M+csFCwBv3/C1Mtep41u2kW2fsWWOrJkcnlcZT2kr/dTx3tN7akttKcU8DnDmpcpcmSPbyLZl27Lts20ZI62cOv7xMrdf02t2PbvDSN7TempLqToOcO6On9Yp25b9Pvst25Y1c3f14vnxT1e5+ZJe03t2u+yeR/LDPU8AzrRXOWxUtpH9lv1pGJ8zt9f59+8Bfb7O9edjyns/3vYs1U+wAJw15afbm897lTlzc5O//z7nl5tcfUoraS3t+TFEexWAM87jz3uVmTEyV65v89++l//1NpcfU0dqSS3ucwL8Gvc5V+ZKabm6y89/X+WP00kXH1KGjAOc9bnDJC2/vfvhOf8CMdqyOsfKCagAAAAASUVORK5CYII=" x="0" y="0" width="985" height="530" preserveAspectRatio="none" result="dispMap"/>
-  <feDisplacementMap in="SourceGraphic" in2="dispMap" scale="54" xChannelSelector="R" yChannelSelector="G"/>
+  <feGaussianBlur stdDeviation="50"/>
 </filter>
 <linearGradient id="glassBg" x1="0%" y1="0%" x2="100%" y2="100%">
-  <stop offset="0%" stop-color="#ffffff"/>
-  <stop offset="50%" stop-color="#f9f6fd"/>
-  <stop offset="100%" stop-color="#f3eefb"/>
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.88"/>
+  <stop offset="50%" stop-color="#f9f6fd" stop-opacity="0.92"/>
+  <stop offset="100%" stop-color="#f3eefb" stop-opacity="0.95"/>
 </linearGradient>
-<linearGradient id="prismaticRim" x1="0%" y1="0%" x2="100%" y2="100%">
-  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
-  <stop offset="18%" stop-color="#93c5fd" stop-opacity="0.65"/>
-  <stop offset="50%" stop-color="#ffffff" stop-opacity="0.45"/>
-  <stop offset="78%" stop-color="#f472b6" stop-opacity="0.72"/>
-  <stop offset="100%" stop-color="#eaddff" stop-opacity="0.92"/>
+<linearGradient id="glassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+  <stop offset="45%" stop-color="#ffffff" stop-opacity="0"/>
+  <stop offset="100%" stop-color="#ffffff" stop-opacity="0.15"/>
+</linearGradient>
+<linearGradient id="glassBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.90"/>
+  <stop offset="50%" stop-color="#cac4d0" stop-opacity="0.55"/>
+  <stop offset="100%" stop-color="#b69df8" stop-opacity="0.65"/>
 </linearGradient>
 </defs>
 <g clip-path="url(#cardClip)">
-  <!-- Base colors + optical backdrop bands bent by Snell's law bezel displacement -->
-  <g filter="url(#liquidRefract)">
-    <rect x="0" y="0" width="985" height="530" fill="url(#glassBg)"/>
-    <circle cx="160" cy="110" r="210" fill="#d0bcff" fill-opacity="0.35" filter="url(#glassBlur)"/>
-    <circle cx="840" cy="430" r="230" fill="#a8c7fa" fill-opacity="0.28" filter="url(#glassBlur)"/>
-    <!-- Light & dark bands positioned along the bezel so feDisplacementMap visibly warps and stretches them -->
-    <g filter="url(#ribbonBlur)">
-      <ellipse cx="130" cy="8" rx="180" ry="24" fill="#ffffff" fill-opacity="0.90"/>
-      <ellipse cx="380" cy="2" rx="120" ry="18" fill="#04060b" fill-opacity="0.16"/>
-      <ellipse cx="610" cy="4" rx="170" ry="20" fill="#93c5fd" fill-opacity="0.55"/>
-      <ellipse cx="870" cy="16" rx="140" ry="22" fill="#ffffff" fill-opacity="0.90"/>
-      <ellipse cx="12" cy="230" rx="22" ry="170" fill="#93c5fd" fill-opacity="0.55"/>
-      <ellipse cx="975" cy="280" rx="22" ry="190" fill="#b69df8" fill-opacity="0.55"/>
-      <ellipse cx="180" cy="524" rx="220" ry="26" fill="#f472b6" fill-opacity="0.50"/>
-      <ellipse cx="520" cy="528" rx="180" ry="20" fill="#b69df8" fill-opacity="0.55"/>
-      <ellipse cx="830" cy="522" rx="200" ry="26" fill="#93c5fd" fill-opacity="0.55"/>
-    </g>
-  </g>
-  <!-- Fresnel internal reflection valley & outer prismatic rim -->
-  <rect x="6" y="6" width="973" height="518" fill="none" stroke="#6e648c" stroke-opacity="0.18" stroke-width="7" filter="url(#bevelMed)" rx="19"/>
+  <rect x="0.5" y="0.5" width="984" height="529" fill="url(#glassBg)" rx="15"/>
+  <circle cx="160" cy="110" r="210" fill="#d0bcff" fill-opacity="0.35" filter="url(#glassBlur)"/>
+  <circle cx="840" cy="430" r="230" fill="#a8c7fa" fill-opacity="0.28" filter="url(#glassBlur)"/>
+  <rect x="0.5" y="0.5" width="984" height="529" fill="url(#glassSheen)" rx="15"/>
 </g>
-<rect x="0.9" y="0.9" width="983.2" height="528.2" fill="none" stroke="url(#prismaticRim)" stroke-width="1.6" rx="24"/>
-<circle cx="26" cy="24" r="6" fill="#ff5f56"/>
-<circle cx="46" cy="24" r="6" fill="#ffbd2e"/>
-<circle cx="66" cy="24" r="6" fill="#27c93f"/>
+<rect x="0.75" y="0.75" width="983.5" height="528.5" fill="none" stroke="url(#glassBorder)" stroke-width="1.5" rx="15"/>
+<circle cx="24" cy="24" r="6" fill="#ff5f56"/>
+<circle cx="44" cy="24" r="6" fill="#ffbd2e"/>
+<circle cx="64" cy="24" r="6" fill="#27c93f"/>
 <text x="34" y="106" fill="#1c1b1f" font-size="7.5">
 <tspan x="34" y="106.0">                            @@@@@@@@@@@@@@@@                            </tspan>
 <tspan x="34" y="114.6">                      @@@@@@@@@@@@@@@@@@@@@@@@@@@@                      </tspan>
