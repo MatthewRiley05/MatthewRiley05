@@ -17,37 +17,55 @@ text, tspan {white-space: pre;}
 </style>
 <defs>
 <clipPath id="cardClip">
-  <rect x="0.5" y="0.5" width="984" height="529" rx="16"/>
+  <rect x="0.5" y="0.5" width="984" height="529" rx="18"/>
 </clipPath>
-<linearGradient id="liquidGloss" x1="15%" y1="0%" x2="65%" y2="85%">
+<filter id="glassBlur" x="-20%" y="-20%" width="140%" height="140%">
+  <feGaussianBlur stdDeviation="50"/>
+</filter>
+<filter id="bevelBlur" x="-10%" y="-10%" width="120%" height="120%">
+  <feGaussianBlur stdDeviation="5"/>
+</filter>
+<linearGradient id="glassBg" x1="0%" y1="0%" x2="100%" y2="100%">
+  <stop offset="0%" stop-color="#1b1f2e" stop-opacity="0.90"/>
+  <stop offset="50%" stop-color="#121622" stop-opacity="0.94"/>
+  <stop offset="100%" stop-color="#0d1018" stop-opacity="0.97"/>
+</linearGradient>
+<linearGradient id="prismaticRim" x1="0%" y1="0%" x2="100%" y2="100%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.80"/>
+  <stop offset="22%" stop-color="#a8c7fa" stop-opacity="0.45"/>
+  <stop offset="50%" stop-color="#ffffff" stop-opacity="0.22"/>
+  <stop offset="78%" stop-color="#f4b8e4" stop-opacity="0.50"/>
+  <stop offset="100%" stop-color="#d0bcff" stop-opacity="0.65"/>
+</linearGradient>
+<linearGradient id="lensBevel" x1="0%" y1="0%" x2="100%" y2="100%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+  <stop offset="35%" stop-color="#d0bcff" stop-opacity="0.07"/>
+  <stop offset="65%" stop-color="#8ab4f8" stop-opacity="0.03"/>
+  <stop offset="100%" stop-color="#f4b8e4" stop-opacity="0.07"/>
+</linearGradient>
+<radialGradient id="cornerCatchTL" cx="0%" cy="0%" r="45%">
   <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
-  <stop offset="30%" stop-color="#ffffff" stop-opacity="0.03"/>
-  <stop offset="55%" stop-color="#ffffff" stop-opacity="0.00"/>
-  <stop offset="100%" stop-color="#d0bcff" stop-opacity="0.05"/>
-</linearGradient>
-<linearGradient id="specularRim" x1="0%" y1="0%" x2="100%" y2="100%">
-  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
-  <stop offset="45%" stop-color="#d0bcff" stop-opacity="0.08"/>
-  <stop offset="100%" stop-color="#d0bcff" stop-opacity="0.35"/>
-</linearGradient>
-<linearGradient id="topBevel" x1="0%" y1="0%" x2="100%" y2="0%">
-  <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-  <stop offset="20%" stop-color="#ffffff" stop-opacity="0.70"/>
-  <stop offset="55%" stop-color="#eaddff" stop-opacity="0.45"/>
   <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-</linearGradient>
+</radialGradient>
+<radialGradient id="cornerCatchBR" cx="100%" cy="100%" r="40%">
+  <stop offset="0%" stop-color="#d0bcff" stop-opacity="0.12"/>
+  <stop offset="100%" stop-color="#d0bcff" stop-opacity="0"/>
+</radialGradient>
 </defs>
 <g clip-path="url(#cardClip)">
-  <rect x="0.5" y="0.5" width="984" height="529" fill="#0b0e14" fill-opacity="0.72" rx="16"/>
-  <path d="M 0,0 L 985,0 L 985,175 Q 480,235 0,130 Z" fill="url(#liquidGloss)"/>
-  <line x1="18" y1="1.5" x2="967" y2="1.5" stroke="url(#topBevel)" stroke-width="1.5"/>
+  <rect x="0.5" y="0.5" width="984" height="529" fill="url(#glassBg)" rx="18"/>
+  <circle cx="160" cy="110" r="210" fill="#d0bcff" fill-opacity="0.20" filter="url(#glassBlur)"/>
+  <circle cx="840" cy="430" r="230" fill="#8ab4f8" fill-opacity="0.15" filter="url(#glassBlur)"/>
+  <rect x="0.5" y="0.5" width="984" height="529" fill="url(#cornerCatchTL)" rx="18"/>
+  <rect x="0.5" y="0.5" width="984" height="529" fill="url(#cornerCatchBR)" rx="18"/>
+  <rect x="4" y="4" width="977" height="522" fill="none" stroke="#000000" stroke-opacity="0.35" stroke-width="10" filter="url(#bevelBlur)" rx="15"/>
+  <rect x="2.5" y="2.5" width="980" height="525" fill="none" stroke="url(#lensBevel)" stroke-width="7" filter="url(#bevelBlur)" rx="16"/>
 </g>
-<rect x="0.5" y="0.5" width="984" height="529" fill="none" stroke="#8e8a99" stroke-opacity="0.18" stroke-width="1" rx="16"/>
-<rect x="1.5" y="1.5" width="982" height="527" fill="none" stroke="url(#specularRim)" stroke-width="1.2" rx="15"/>
+<rect x="0.8" y="0.8" width="983.4" height="528.4" fill="none" stroke="url(#prismaticRim)" stroke-width="1.6" rx="18"/>
 <circle cx="24" cy="24" r="6" fill="#ff5f56"/>
 <circle cx="44" cy="24" r="6" fill="#ffbd2e"/>
 <circle cx="64" cy="24" r="6" fill="#27c93f"/>
-<text x="34" y="106" fill="#f4eff4" font-size="7.5">
+<text x="34" y="106" fill="#e6e0e9" font-size="7.5">
 <tspan x="34" y="106.0">                            @@@@@@@@@@@@@@@@                            </tspan>
 <tspan x="34" y="114.6">                      @@@@@@@@@@@@@@@@@@@@@@@@@@@@                      </tspan>
 <tspan x="34" y="123.2">                  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                  </tspan>
@@ -87,10 +105,10 @@ text, tspan {white-space: pre;}
 <tspan x="34" y="415.6">                      @@@@@@@@@@@@@@@@@@@@@@@@@@@@                      </tspan>
 <tspan x="34" y="424.2">                            @@@@@@@@@@@@@@@@                            </tspan>
 </text>
-<text x="390" y="30" fill="#f4eff4" font-size="15">
+<text x="390" y="30" fill="#e6e0e9" font-size="15">
 <tspan x="390" y="30">matthewriley05@polyu</tspan> -———————————————————————————————————-—-
 <tspan x="390" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Linux CachyOS, Android 17, Windows 11</tspan>
-<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ...................... </tspan><tspan class="value" id="age_data">21 years, 5 months, 20 days</tspan>
+<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ...................... </tspan><tspan class="value" id="age_data">22 years, 5 months, 29 days</tspan>
 <tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">The Hong Kong Polytechnic University</tspan>
 <tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Terminal / Shell</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">kitty / fish</tspan>
 <tspan x="390" y="130" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> .............................................. </tspan><tspan class="value">VSCode</tspan>
@@ -108,8 +126,8 @@ text, tspan {white-space: pre;}
 <tspan x="390" y="390" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ............................... </tspan><tspan class="value">Matthew Raymundo</tspan>
 <tspan x="390" y="410" class="cc">. </tspan><tspan class="key">Discord</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">MatthewRiley05</tspan>
 <tspan x="390" y="450">- Telemetry</tspan> -————————————————————————————————————————————-—-
-<tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> .... </tspan><tspan class="value" id="repo_data">21</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="cc" id="contrib_data_dots"> </tspan><tspan class="value" id="contrib_data">25</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> ............. </tspan><tspan class="value" id="star_data">2</tspan>
-<tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> .................... </tspan><tspan class="value" id="commit_data">902</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ......... </tspan><tspan class="value" id="follower_data">4</tspan>
-<tspan x="390" y="510" class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc" id="loc_data_dots"> ........ </tspan><tspan class="value" id="loc_data">1,389,646</tspan> (<tspan class="addColor" id="loc_add">2,203,939</tspan><tspan class="addColor">++</tspan>, <tspan id="loc_del_dots"></tspan><tspan class="delColor" id="loc_del">814,293</tspan><tspan class="delColor">--</tspan>)
+<tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> .... </tspan><tspan class="value" id="repo_data">20</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="cc" id="contrib_data_dots"> </tspan><tspan class="value" id="contrib_data">24</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> ............. </tspan><tspan class="value" id="star_data">0</tspan>
+<tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> .................... </tspan><tspan class="value" id="commit_data">841</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ......... </tspan><tspan class="value" id="follower_data">4</tspan>
+<tspan x="390" y="510" class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc" id="loc_data_dots"> ........ </tspan><tspan class="value" id="loc_data">1,377,319</tspan> (<tspan class="addColor" id="loc_add">2,188,884</tspan><tspan class="addColor">++</tspan>, <tspan id="loc_del_dots"></tspan><tspan class="delColor" id="loc_del">811,565</tspan><tspan class="delColor">--</tspan>)
 </text>
 </svg>
