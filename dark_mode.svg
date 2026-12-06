@@ -17,78 +17,77 @@ text, tspan {white-space: pre;}
 </style>
 <defs>
 <clipPath id="cardClip">
-  <rect x="0.5" y="0.5" width="984" height="529" rx="15"/>
+  <rect x="0.5" y="0.5" width="984" height="529" rx="16"/>
 </clipPath>
-<filter id="glassBlur" x="-20%" y="-20%" width="140%" height="140%">
-  <feGaussianBlur stdDeviation="50"/>
-</filter>
-<linearGradient id="glassBg" x1="0%" y1="0%" x2="100%" y2="100%">
-  <stop offset="0%" stop-color="#1b1f2e" stop-opacity="0.88"/>
-  <stop offset="50%" stop-color="#121622" stop-opacity="0.92"/>
-  <stop offset="100%" stop-color="#0d1018" stop-opacity="0.95"/>
+<linearGradient id="liquidGloss" x1="15%" y1="0%" x2="65%" y2="85%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+  <stop offset="30%" stop-color="#ffffff" stop-opacity="0.03"/>
+  <stop offset="55%" stop-color="#ffffff" stop-opacity="0.00"/>
+  <stop offset="100%" stop-color="#d0bcff" stop-opacity="0.05"/>
 </linearGradient>
-<linearGradient id="glassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
-  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
-  <stop offset="45%" stop-color="#ffffff" stop-opacity="0"/>
-  <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/>
+<linearGradient id="specularRim" x1="0%" y1="0%" x2="100%" y2="100%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+  <stop offset="45%" stop-color="#d0bcff" stop-opacity="0.08"/>
+  <stop offset="100%" stop-color="#d0bcff" stop-opacity="0.35"/>
 </linearGradient>
-<linearGradient id="glassBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-  <stop offset="0%" stop-color="#eaddff" stop-opacity="0.38"/>
-  <stop offset="50%" stop-color="#ffffff" stop-opacity="0.08"/>
-  <stop offset="100%" stop-color="#d0bcff" stop-opacity="0.25"/>
+<linearGradient id="topBevel" x1="0%" y1="0%" x2="100%" y2="0%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+  <stop offset="20%" stop-color="#ffffff" stop-opacity="0.70"/>
+  <stop offset="55%" stop-color="#eaddff" stop-opacity="0.45"/>
+  <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
 </linearGradient>
 </defs>
 <g clip-path="url(#cardClip)">
-  <rect x="0.5" y="0.5" width="984" height="529" fill="url(#glassBg)" rx="15"/>
-  <circle cx="160" cy="110" r="210" fill="#d0bcff" fill-opacity="0.22" filter="url(#glassBlur)"/>
-  <circle cx="840" cy="430" r="230" fill="#8ab4f8" fill-opacity="0.16" filter="url(#glassBlur)"/>
-  <rect x="0.5" y="0.5" width="984" height="529" fill="url(#glassSheen)" rx="15"/>
+  <rect x="0.5" y="0.5" width="984" height="529" fill="#0b0e14" fill-opacity="0.72" rx="16"/>
+  <path d="M 0,0 L 985,0 L 985,175 Q 480,235 0,130 Z" fill="url(#liquidGloss)"/>
+  <line x1="18" y1="1.5" x2="967" y2="1.5" stroke="url(#topBevel)" stroke-width="1.5"/>
 </g>
-<rect x="0.75" y="0.75" width="983.5" height="528.5" fill="none" stroke="url(#glassBorder)" stroke-width="1.5" rx="15"/>
+<rect x="0.5" y="0.5" width="984" height="529" fill="none" stroke="#8e8a99" stroke-opacity="0.18" stroke-width="1" rx="16"/>
+<rect x="1.5" y="1.5" width="982" height="527" fill="none" stroke="url(#specularRim)" stroke-width="1.2" rx="15"/>
 <circle cx="24" cy="24" r="6" fill="#ff5f56"/>
 <circle cx="44" cy="24" r="6" fill="#ffbd2e"/>
 <circle cx="64" cy="24" r="6" fill="#27c93f"/>
-<text x="34" y="106" fill="#e6e0e9" font-size="7.5">
-<tspan x="34" y="106.0">                           @@@@@@@@@@@@@@@@@@                           </tspan>
+<text x="34" y="106" fill="#f4eff4" font-size="7.5">
+<tspan x="34" y="106.0">                            @@@@@@@@@@@@@@@@                            </tspan>
 <tspan x="34" y="114.6">                      @@@@@@@@@@@@@@@@@@@@@@@@@@@@                      </tspan>
 <tspan x="34" y="123.2">                  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                  </tspan>
-<tspan x="34" y="131.8">               @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@               </tspan>
-<tspan x="34" y="140.4">             @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@             </tspan>
-<tspan x="34" y="149.0">           @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@           </tspan>
-<tspan x="34" y="157.6">         @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@         </tspan>
-<tspan x="34" y="166.2">       @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@       </tspan>
-<tspan x="34" y="174.8">      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@      </tspan>
-<tspan x="34" y="183.4">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@     </tspan>
-<tspan x="34" y="192.0">      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@    </tspan>
-<tspan x="34" y="200.6">        @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@   </tspan>
-<tspan x="34" y="209.2">  @       @@@@@@@@@@@@@@@@@@@@@@@@@ @@@@                @@@@@@@@@@@@@@  </tspan>
-<tspan x="34" y="217.8"> @@@@      @@@@@@@@@@@@@@@@@@@@@@   @@@@@                 @@@@@@@@@@@@@ </tspan>
-<tspan x="34" y="226.4"> @@@@@@      @@@@@@@@@@@@@@@@@@     @@@@@@@@@@@@@@@@@       @@@@@@@@@@@ </tspan>
-<tspan x="34" y="235.0"> @@@@@@@@      @@@@@@@@@@@@@@       @@@@@@@@@@@@@@@@@@@     @@@@@@@@@@@ </tspan>
-<tspan x="34" y="243.6">@@@@@@@@@@@      @@@@@@@@@@         @@@@@@@@@@@@@@@@@@@@     @@@@@@@@@@@</tspan>
-<tspan x="34" y="252.2">@@@@@@@@@@@@       @@@@@@           @@@@@@@@@@@@@@@@@@@@     @@@@@@@@@@@</tspan>
-<tspan x="34" y="260.8">@@@@@@@@@@@@@@       @@@      @@    @@@@@@@@@@@@@@@@@@@     @@@@@@@@@@@@</tspan>
-<tspan x="34" y="269.4">@@@@@@@@@@@@@@@@            @@@@    @@@@@@@@@@@@           @@@@@@@@@@@@@</tspan>
-<tspan x="34" y="278.0">@@@@@@@@@@@@@@@@@@        @@@@@@    @@@@@@@@@@@@         @@@@@@@@@@@@@@@</tspan>
-<tspan x="34" y="286.6">@@@@@@@@@@@@@@@@@@@@     @@@@@@@    @@@@@@@@@@@@@      @@@@@@@@@@@@@@@@@</tspan>
-<tspan x="34" y="295.2"> @@@@@@@@@@@@@@@@@@@@@ @@@@@@@@@    @@@@@@@@@@@@@@      @@@@@@@@@@@@@@@ </tspan>
-<tspan x="34" y="303.8"> @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@    @@@@@@@@@@@@@@@      @@@@@@@@@@@@@@ </tspan>
-<tspan x="34" y="312.4"> @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@    @@@@@@@@@@@@@@@@@     @@@@@@@@@@@@@ </tspan>
-<tspan x="34" y="321.0">  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@    @@@@@@@@@@@@@@@@@@     @@@@@@@@@@@  </tspan>
-<tspan x="34" y="329.6">   @@@@@@@@@@@@@@@@@@@@@@@@@@@@@    @@@@@@@@@@@@@@@@@@@     @@@@@@@@@   </tspan>
-<tspan x="34" y="338.2">    @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@     @@@@@@@    </tspan>
-<tspan x="34" y="346.8">     @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@     @@@@@     </tspan>
-<tspan x="34" y="355.4">      @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@     @@@      </tspan>
-<tspan x="34" y="364.0">       @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@             </tspan>
-<tspan x="34" y="372.6">         @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@            </tspan>
-<tspan x="34" y="381.2">           @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@           </tspan>
-<tspan x="34" y="389.8">             @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@             </tspan>
-<tspan x="34" y="398.4">               @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@               </tspan>
+<tspan x="34" y="131.8">               @@@@@@@@@@@@@@@            @@@@@@@@@@@@@@@               </tspan>
+<tspan x="34" y="140.4">             @@@@@@@@@@@                        @@@@@@@@@@@             </tspan>
+<tspan x="34" y="149.0">           @@@@@@@@@@                              @@@@@@@@@@           </tspan>
+<tspan x="34" y="157.6">         @@@@@@@@@                                    @@@@@@@@@         </tspan>
+<tspan x="34" y="166.2">       @@@@@@@@@                                        @@@@@@@@@       </tspan>
+<tspan x="34" y="174.8">      @@@@@@@@                                            @@@@@@@@      </tspan>
+<tspan x="34" y="183.4">     @@@@@@@                                                @@@@@@@     </tspan>
+<tspan x="34" y="192.0">      @@@@@                                                  @@@@@@@    </tspan>
+<tspan x="34" y="200.6">        @@                                                    @@@@@@@   </tspan>
+<tspan x="34" y="209.2">  @      @                         @    @@@@@@@@@@@@@@@@       @@@@@@@  </tspan>
+<tspan x="34" y="217.8">  @@@   @@@                      @@@     @@@@@@@@@@@@@@@@@      @@@@@@  </tspan>
+<tspan x="34" y="226.4"> @@@@@@@@@@@@                  @@@@@                 @@@@@@@     @@@@@@ </tspan>
+<tspan x="34" y="235.0"> @@@@@@  @@@@@@              @@@@@@@                   @@@@@     @@@@@@ </tspan>
+<tspan x="34" y="243.6">@@@@@@     @@@@@@          @@@@@@@@@                    @@@@@     @@@@@@</tspan>
+<tspan x="34" y="252.2">@@@@@@      @@@@@@@      @@@@@@@@@@@                    @@@@@     @@@@@@</tspan>
+<tspan x="34" y="260.8">@@@@@@        @@@@@@@   @@@@@@  @@@@                   @@@@@      @@@@@@</tspan>
+<tspan x="34" y="269.4">@@@@@@          @@@@@@@@@@@@    @@@@            @@@@@@@@@@@       @@@@@@</tspan>
+<tspan x="34" y="278.0">@@@@@@            @@@@@@@@      @@@@            @@@@@@@@@         @@@@@@</tspan>
+<tspan x="34" y="286.6">@@@@@@              @@@@@       @@@@             @@@@@@           @@@@@@</tspan>
+<tspan x="34" y="295.2"> @@@@@@               @         @@@@              @@@@@@         @@@@@@ </tspan>
+<tspan x="34" y="303.8"> @@@@@@                         @@@@               @@@@@@        @@@@@@ </tspan>
+<tspan x="34" y="312.4">  @@@@@@                        @@@@                 @@@@@      @@@@@@  </tspan>
+<tspan x="34" y="321.0">  @@@@@@@                       @@@@                  @@@@@    @@@@@@@  </tspan>
+<tspan x="34" y="329.6">   @@@@@@@                      @@@@                   @@@@@  @@@@@@@   </tspan>
+<tspan x="34" y="338.2">    @@@@@@@                                             @@@@@@@@@@@@    </tspan>
+<tspan x="34" y="346.8">     @@@@@@@                                             @@@  @@@@@     </tspan>
+<tspan x="34" y="355.4">      @@@@@@@@                                                 @@@      </tspan>
+<tspan x="34" y="364.0">       @@@@@@@@@                                        @@@             </tspan>
+<tspan x="34" y="372.6">         @@@@@@@@@                                    @@@@@@            </tspan>
+<tspan x="34" y="381.2">           @@@@@@@@@@                              @@@@@@@@@@           </tspan>
+<tspan x="34" y="389.8">             @@@@@@@@@@@                        @@@@@@@@@@@             </tspan>
+<tspan x="34" y="398.4">               @@@@@@@@@@@@@@@            @@@@@@@@@@@@@@@               </tspan>
 <tspan x="34" y="407.0">                  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                  </tspan>
 <tspan x="34" y="415.6">                      @@@@@@@@@@@@@@@@@@@@@@@@@@@@                      </tspan>
-<tspan x="34" y="424.2">                           @@@@@@@@@@@@@@@@@@                           </tspan>
+<tspan x="34" y="424.2">                            @@@@@@@@@@@@@@@@                            </tspan>
 </text>
-<text x="390" y="30" fill="#e6e0e9" font-size="15">
+<text x="390" y="30" fill="#f4eff4" font-size="15">
 <tspan x="390" y="30">matthewriley05@polyu</tspan> -———————————————————————————————————-—-
 <tspan x="390" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Linux CachyOS, Android 17, Windows 11</tspan>
 <tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ...................... </tspan><tspan class="value" id="age_data">21 years, 5 months, 20 days</tspan>
